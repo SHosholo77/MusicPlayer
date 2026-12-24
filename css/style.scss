@@ -15,6 +15,7 @@ body {
 }
 
 
+
 .bg {
   position: absolute;
   top: 0;
@@ -49,9 +50,13 @@ body {
   justify-content: space-between;
 }
 
+.description-window{
+  position: relative;
+}
+
 button {
-  background: rgb(101, 101, 101);
-  border: 2px solid #2f2c2cff;
+  background: #ffffff;
+  border: 2px solid #000000;
   cursor: pointer;
 }
 
@@ -70,7 +75,7 @@ button {
     height: 40px;
     border-radius: 4px;
     padding: 5px;
-    background: rgb(101, 101, 101);
+    background: #ffffff;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -78,7 +83,7 @@ button {
     gap: 4px;
     cursor: pointer;
     overflow: hidden;
-    border: 2px solid #2f2c2cff;
+    border: 2px solid #000000;
 
     .line {
       width: 40%;
@@ -89,7 +94,7 @@ button {
   }
 
   .setting {
-    background: #acacac;
+    background: #e7dede;
     padding: 20px;
     display: none;
     flex-direction: column;
@@ -99,6 +104,7 @@ button {
         width: 100%;
         height: 30px;
         border-radius: 3px;
+        padding: 5px;
       }
     }
 
@@ -107,6 +113,8 @@ button {
       button {
         width: 100%;
         height: 30px;
+        border-radius: 3px;
+        padding: 5px;
       }
     }
 
@@ -133,20 +141,23 @@ button {
       .input {
         input {
           width: 100%;
-          height: 30px;
+          height: 35px;
           outline: none;
           border-left: 2px solid #2f2c2cff;
           border-top: 2px solid #2f2c2cff;
           border-bottom: 2px solid #2f2c2cff;
           border-top-left-radius: 3px;
           border-bottom-left-radius: 3px;
+          padding: 5px;
         }
       }
 
-      .button {
+      .submit {
         button {
+          width: 80px;
+          height: 35px;
           margin: -1px;
-          border: 2px solid #2f2c2cff;
+          border: 2px solid #000000;
           border-top-right-radius: 3px;
           border-bottom-right-radius: 3px;
         }
@@ -157,7 +168,7 @@ button {
   .player {
     width: 300px;
     padding: 15px;
-    background: #acacac;
+    background: #e7dede;
     border-radius: 10px;
 
     .artis-bg {
@@ -169,13 +180,13 @@ button {
       }
     }
 
-    .music-setting {
+    .progress-setting {
       margin: 5px;
 
       .progress-bar-bg {
         width: 100%;
         height: 8px;
-        background: rgba(196, 194, 194, 0.445);
+        background: rgba(255, 255, 255, 0.445);
         border-radius: 10px;
         cursor: pointer;
         overflow: hidden;
@@ -184,7 +195,7 @@ button {
         .progress-fill {
           height: 100%;
           width: 0%;
-          background: #2f2c2cff;
+          background: #000000;
           transition: width 0.1s linear;
           border-radius: 10px;
         }
@@ -193,23 +204,20 @@ button {
 
       .time {
         margin: 3px;
-        color: #2f2c2cff;
+        color: #000000;
       }
+    }
 
-
-      .controls {
-        justify-content: space-evenly;
-        align-items: center;
-
-        button {
-          width: 50px;
-          height: 50px;
-          background: rgb(101, 101, 101);
-          border: 2px solid #2f2c2cff;
-          outline: none;
-          border-radius: 50%;
-          cursor: pointer;
-        }
+    .controls {
+      button {
+        width: 45px;
+        height: 35px;
+        background: #ffffff;
+        border: 2px solid #000000;
+        outline: none;
+        border-radius: 3px;
+        cursor: pointer;
+        margin: 3px;
       }
     }
   }

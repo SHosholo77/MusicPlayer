@@ -3,7 +3,7 @@
 // ------------------------------
 
 const GAP = 1;
-const SIZE = 50;
+const SIZE = 20;
 const STEP = SIZE + GAP;
 
 // ------------------------------
@@ -32,7 +32,7 @@ let attempts = 0;
 // COLORS & ANIMATION STATE
 // ------------------------------
 
-let bgColor = "rgb(31, 30, 30)";
+let bgColor = "rgb(0, 0, 0)";
 let spColor = "red";
 let spShadowColor = null;
 let spiralSizeMultiplier = 1;

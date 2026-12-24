@@ -9,7 +9,7 @@ function Grid(width, height, shape) {
   const offsetX = (width - gridWidth) / 2;
   const offsetY = (height - gridHeight) / 2;
 
-  const boxColor = color("rgba(0, 238, 255, 0.1)");
+  const boxColor = color("rgba(0, 0, 0, 0.96)");
 
   noStroke();
   fill(boxColor);
